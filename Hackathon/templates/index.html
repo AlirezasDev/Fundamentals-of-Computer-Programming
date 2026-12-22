@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Manager</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Library Management System</h1>
+            <p class="subtitle">FC Hackathon Project - Add, search, and remove books from the catalog</p>
+        </header>
+
+        <section class="card">
+            <h2>Add a New Book</h2>
+            <form action="{{ url_for('add_book') }}" method="post" class="grid-form">
+                <input type="text" name="title" placeholder="Book Title" required>
+                <input type="text" name="author" placeholder="Author" required>
+                <input type="text" name="publisher" placeholder="Publisher" required>
+                <input type="number" name="price" placeholder="Price" min="0" required>
+                <button type="submit">Add Book</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <div class="list-header">
+                <h2>Book Catalog ({{ books|length }})</h2>
+                <form action="{{ url_for('index') }}" method="get" class="search-form">
+                    <input type="text" name="q" value="{{ query }}" placeholder="Search by title, author, or publisher">
+                    <button type="submit">Search</button>
+                    {% if query %}
+                    <a href="{{ url_for('index') }}" class="clear-link">Clear</a>
+                    {% endif %}
+                </form>
+            </div>
+
+            {% if books %}
+            <table>
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Author</th>
+                        <th>Publisher</th>
+                        <th>Price</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for book in books %}
+                    <tr>
+                        <td>{{ book['title'] }}</td>
+                        <td>{{ book['author'] }}</td>
+                        <td>{{ book['publisher'] }}</td>
+                        <td>{{ book['price'] }}</td>
+                        <td>
+                            <form action="{{ url_for('delete_book', book_id=book['id']) }}" method="post">
+                                <button type="submit" class="danger">Delete</button>
+                            </form>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+            {% else %}
+            <p class="empty">No books found.</p>
+            {% endif %}
+        </section>
+    </main>
+</body>
+</html>
