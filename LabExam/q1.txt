@@ -1,0 +1,6 @@
+git clone <repository-url> C:\git\LabExam
+cd C:\git\LabExam
+git add .gitignore
+git commit -m "Add gitignore for Python, C, VS Code, and LaTeX"
+git push origin main
+doskey.exe /history >> q1.txt

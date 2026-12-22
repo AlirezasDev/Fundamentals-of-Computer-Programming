@@ -1,0 +1,8 @@
+mkdir FileMgmt
+mkdir FileMgmt\AB
+echo Sample content for file a.txt. > FileMgmt\AB\a.txt
+echo Sample content for file b.tst copied from AB to CD. > FileMgmt\AB\b.tst
+mkdir FileMgmt\CD
+copy FileMgmt\AB\b.tst FileMgmt\CD\b.tst
+del FileMgmt\AB\b.tst
+doskey.exe /history >> q2.txt
