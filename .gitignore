@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.db
+
+# C / C++ build artifacts
+*.o
+*.obj
+*.exe
+*.out
+testout/
+
+# Editors / OS
+.vscode/
+.DS_Store
+Thumbs.db
