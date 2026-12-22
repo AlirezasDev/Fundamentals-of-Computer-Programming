@@ -1,5 +1,7 @@
 # Fundamentals of Computer Programming (FC)
 
+[![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-Catch2-blue.svg)]() [![Python](https://img.shields.io/badge/Python-Flask%20%7C%20pytest-green.svg)]()
+
 Course assignments, exams, and lab work for **Fundamentals of Computer Programming** (Fall 2019, Iran University of Science and Technology, Instructor: Dr. Sauleh Eetemadi).
 
 Course page: https://www.sauleh.ir/fc98/
@@ -49,3 +51,8 @@ cd Hackathon
 pip install -r requirements.txt
 python app.py
 ```
+
+## License & Contact
+
+- **License:** See repository `LICENSE` file (if present); otherwise all rights reserved for educational/portfolio viewing.
+- **Author:** [Alireza Sepehri](https://github.com/AlirezasDev) · [LinkedIn](https://www.linkedin.com/in/alsep/) · [alsep.ir](https://alsep.ir)
