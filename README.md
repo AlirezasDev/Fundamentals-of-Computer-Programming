@@ -2,7 +2,7 @@
 
 [![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-Catch2-blue.svg)]() [![Python](https://img.shields.io/badge/Python-Flask%20%7C%20pytest-green.svg)]()
 
-Course assignments, exams, and lab work for **Fundamentals of Computer Programming** (Fall 2019, Iran University of Science and Technology, Instructor: Dr. Sauleh Eetemadi).
+Course assignments, exams, and lab work for **Fundamentals of Computer Programming** (Iran University of Science and Technology, Instructor: Dr. Sauleh Eetemadi).
 
 Course page: https://www.sauleh.ir/fc98/
 
